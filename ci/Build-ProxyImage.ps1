@@ -41,8 +41,8 @@ Import-Module (Join-Path $repo 'windows\tests\SwarmTestHelpers.psm1') -Force
 
 # The Nano Server images of the two Windows tags that the proxy image covers, by digest (each tag is an index of one build).
 $bases = @{
-    ltsc2022 = 'mcr.microsoft.com/windows/nanoserver:ltsc2022@sha256:32729e1cdc6718c90952375e9bbae2b2c5d38f41ceb50a693fc2383b76df28fd'
-    ltsc2025 = 'mcr.microsoft.com/windows/nanoserver:ltsc2025@sha256:4d81c65bfec7e1b00e004ba8d7306347a880935179bc20cae1044b5a7d35f789'
+    ltsc2022 = 'mcr.microsoft.com/windows/nanoserver:ltsc2022@sha256:c977d4012a88237627951f917efb2e2f4098c952dd9d86b3423838bfa16e279b'
+    ltsc2025 = 'mcr.microsoft.com/windows/nanoserver:ltsc2025@sha256:f29bdbc2a50e7c954c5514c24f94016446cf161906444cc007a1e0973ceb8065'
 }
 
 function Write-Step([string] $Message) { Write-Host ("[proxy-image {0}] {1}" -f (Get-Date).ToUniversalTime().ToString('HH:mm:ss'), $Message) }
