@@ -156,7 +156,7 @@ MICROVM_SERVICES=(linux-microvm linux-microvm-docker)
 TOKEN_CLASS=CLASS-TOKEN-MICROVM-5e9c1d7a3b2f4086   # made up; only the proxy's secret holds it
 PLACEHOLDER=machine-runner-swarm-placeholder
 ZEROS=0000000000000000000000000000000000000000000000000000000000000000
-BUILD_BASE=busybox:1.37@sha256:bdf57e528e45e4433820e045b29b4597825a1c9e38353532d90a01445013f82e   # the base image of the build in the docker class
+BUILD_BASE=busybox:1.38@sha256:850f8d5ddea5167d5818f023fbbf809d9dcffc9d3c844e597e26b27b401ab7d5   # the base image of the build in the docker class
 
 # ---------------------------------------------------------------------------------------------
 # Helpers
